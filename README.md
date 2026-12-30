@@ -14,6 +14,13 @@ This is a simulated professional engagement using public data, not a real client
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [HSE RIDKIND XLSX](https://www.hse.gov.uk/statistics/assets/docs/ridkind.xlsx)
+- [HSE tables index](https://www.hse.gov.uk/statistics/tables/)
+
+
+
 **Official dataset:** [HSE RIDDOR reported injuries](https://www.hse.gov.uk/statistics/tables/)
 
 Under RIDDOR Injuries download RIDKIND, Table 2 (non-fatal injuries to employees by accident kind and broad industry); direct https://www.hse.gov.uk/statistics/assets/docs/ridkind.xlsx . Use HSE notes and latest two complete comparable years.
