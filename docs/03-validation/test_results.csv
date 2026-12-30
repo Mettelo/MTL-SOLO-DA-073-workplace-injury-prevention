@@ -1,0 +1,6 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Each count >=0",,,NOT_RUN,
+T2,"category/total reconciliation (or documented non-additivity)",,,NOT_RUN,
+T3,"no suppressed values treated as zero",,,NOT_RUN,
+T4,"five source cell checks",,,NOT_RUN,
+T5,"no injury counts called incidence rates.",,,NOT_RUN,
